@@ -1,0 +1,83 @@
+#PigParent {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 2rem;
+
+    .Parent {
+        width: 40%;
+        height: 95vh;
+        background-color: rgba(43, 243, 43, 0.274);
+        border-radius: 2rem;
+
+        .Pigson {
+            width: 100%;
+            height: 35%;
+            /* background-color: blue; */
+            border-radius: 2rem;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 2rem;
+            }
+
+            .Son {
+                width: 60%;
+                height: 60%;
+                background-color:white;
+                left: 80px;
+                top: 9rem;
+                border-radius: 2rem;
+                display: flex;
+                justify-content: flex-start;
+                align-items: center;
+                flex-direction: column;
+                font-size: 1.5rem;
+                i{
+                     font-size: 2rem;
+                }
+                #Myinput{
+                    border: none;
+                    height: 100%;
+                    font-size: .5rem;
+                   background-color: rgba(178, 236, 216, 0.596);
+                   border-radius: 1rem;
+                }
+
+            }
+        }
+         .Buttons {
+        width: 100%;
+        height: 20%;
+        /* background-color: blue; */
+        margin-top: 5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+        input{
+         border: none;
+         width: 80%;
+         height: 40%;
+         border-radius: .7rem;
+         
+        }
+        div{
+            width: 100%;
+             height: 50%;
+            /* background-color: blueviolet; */
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+    }
+
+    }
+   
+
+}
